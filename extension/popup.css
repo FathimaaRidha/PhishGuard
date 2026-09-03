@@ -1,0 +1,180 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    width: 380px;
+    min-height: 500px;
+    font-family: Arial, sans-serif;
+    background: #f5f7fb;
+    color: #172033;
+}
+
+.container {
+    padding: 20px;
+}
+
+.header {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 20px;
+}
+
+.logo {
+    font-size: 38px;
+}
+
+.header h1 {
+    margin: 0;
+    font-size: 22px;
+}
+
+.header p {
+    margin: 3px 0 0;
+    color: #6b7280;
+}
+
+.loading {
+    text-align: center;
+    padding: 40px 10px;
+    color: #64748b;
+}
+
+.status-box {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 16px;
+    border-radius: 14px;
+    background: #dcfce7;
+    margin-bottom: 20px;
+}
+
+.status-box.danger {
+    background: #fee2e2;
+}
+
+.status-box.warning {
+    background: #fef3c7;
+}
+
+#statusIcon {
+    font-size: 35px;
+}
+
+.status-box h2 {
+    margin: 0;
+    font-size: 18px;
+}
+
+.status-box p {
+    margin: 5px 0 0;
+    font-size: 12px;
+    color: #64748b;
+    word-break: break-all;
+}
+
+.score-container {
+    text-align: center;
+    margin: 10px 0;
+}
+
+#score {
+    display: inline;
+    font-size: 52px;
+    font-weight: bold;
+}
+
+.score-container span {
+    color: #64748b;
+}
+
+.meter {
+    height: 10px;
+    background: #e5e7eb;
+    border-radius: 10px;
+    overflow: hidden;
+    margin-bottom: 25px;
+}
+
+#meterBar {
+    height: 100%;
+    width: 0%;
+    transition: width 0.5s;
+}
+
+.section {
+    margin-top: 20px;
+}
+
+.section h3 {
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+
+.indicator {
+    display: flex;
+    justify-content: space-between;
+    padding: 10px;
+    margin-bottom: 8px;
+    border-radius: 8px;
+    background: white;
+    border: 1px solid #e5e7eb;
+}
+
+.indicator b {
+    font-size: 13px;
+}
+
+.indicator p {
+    margin: 3px 0 0;
+    font-size: 11px;
+    color: #64748b;
+}
+
+.indicator strong {
+    color: #dc2626;
+}
+
+.feature {
+    display: flex;
+    justify-content: space-between;
+    padding: 7px 0;
+    border-bottom: 1px solid #e5e7eb;
+    font-size: 12px;
+}
+
+.feature span {
+    color: #64748b;
+}
+
+.feature b {
+    max-width: 190px;
+    text-align: right;
+    word-break: break-word;
+}
+
+button {
+    width: 100%;
+    margin-top: 20px;
+    padding: 12px;
+    border: none;
+    border-radius: 9px;
+    background: #172033;
+    color: white;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+button:hover {
+    background: #273449;
+}
+
+.error {
+    background: #fee2e2;
+    color: #991b1b;
+    padding: 15px;
+    border-radius: 10px;
+}

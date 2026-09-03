@@ -1,0 +1,47 @@
+{
+    "manifest_version": 3,
+
+    "name": "PhishGuard URL Protector",
+
+    "version": "1.0.0",
+
+    "description": "Automatically analyzes websites for phishing risks.",
+
+    "permissions": [
+        "storage",
+        "tabs"
+    ],
+
+    "host_permissions": [
+        "http://127.0.0.1:5000/*",
+        "http://*/*",
+        "https://*/*"
+    ],
+
+    "background": {
+        "service_worker": "background.js"
+    },
+
+    "action": {
+        "default_popup": "popup.html"
+    },
+
+    "content_scripts": [
+        {
+            "matches": [
+                "http://*/*",
+                "https://*/*"
+            ],
+
+            "js": [
+                "content.js"
+            ],
+
+            "css": [
+                "warning.css"
+            ],
+
+            "run_at": "document_start"
+        }
+    ]
+}
