@@ -3,7 +3,7 @@ import {createRoot} from 'react-dom/client';
 import {ShieldCheck,LayoutDashboard,Globe2,Mail,MessageSquareText,History,Bookmark,FileText,Settings,HelpCircle,Search,Bell,Sun,Moon,ChevronLeft,ArrowRight,ExternalLink,Trash2,BookmarkCheck,Download,Copy,CheckCircle2,AlertTriangle,ShieldAlert,Clock3,Activity,LockKeyhole,Send,RefreshCw,Menu,X,Info,LogIn} from 'lucide-react';
 import './style.css';
 
-const API=(import.meta.env.VITE_API_URL||'http://127.0.0.1:5000/api').replace(/\/$/,'');
+const API=(import.meta.env.VITE_API_URL||'https://phishguard-6utk.onrender.com/api').replace(/\/$/,'');
 const KEY='phishguard.local.v2';
 const defaultState={history:[],saved:[],deletedIds:[],theme:'dark',protection:true,notifications:true};
 const load=()=>{
